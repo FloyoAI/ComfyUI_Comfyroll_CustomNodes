@@ -61,7 +61,6 @@ NODE_CLASS_MAPPINGS = {
     "CR Simple List": CR_SimpleList,          
     "CR Float Range List": CR_FloatRangeList,
     "CR Integer Range List": CR_IntegerRangeList,
-    "CR Load Text List": CR_LoadTextList,
     "CR Binary To Bit List": CR_BinaryToBitList,
     "CR Text Cycler": CR_TextCycler,
     "CR Value Cycler": CR_ValueCycler, 
@@ -267,7 +266,6 @@ NODE_CLASS_MAPPINGS = {
     "CR Current Frame": CR_CurrentFrame,
     #"CR Input Text List": CR_InputTextList,   
     # IO
-    "CR Load Animation Frames": CR_LoadAnimationFrames,
     "CR Load Flow Frames": CR_LoadFlowFrames,
     "CR Output Flow Frames": CR_OutputFlowFrames,
     ### Legacy
@@ -308,7 +306,6 @@ NODE_DISPLAY_NAME_MAPPINGS = {
     "CR Float Range List": "📜 CR Float Range List",
     "CR Integer Range List": "📜 CR Integer Range List", 
     "CR Load Value List": "📜 CR Load Value List",   
-    "CR Load Text List": "📜 CR Load Text List",
     "CR Binary To Bit List": "📜 CR Binary To Bit List",
     "CR Text Cycler": "📜 CR Text Cycler",
     "CR Value Cycler": "📜 CR Value Cycler",
@@ -510,7 +507,6 @@ NODE_DISPLAY_NAME_MAPPINGS = {
     "CR Debatch Frames": "🛠️ CR Debatch Frames",    
     "CR Current Frame": "🛠️ CR Current Frame",
     # IO
-    "CR Load Animation Frames": "⌨️ CR Load Animation Frames",
     "CR Load Flow Frames": "⌨️ CR Load Flow Frames",
     "CR Output Flow Frames": "⌨️ CR Output Flow Frames", 
     ### Legacy
